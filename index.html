@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ランディングページ デモ</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ========================================
+       Header
+       ======================================== -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="#" class="header__logo">DEMO SITE</a>
+        <nav class="header__nav">
+          <a href="#features" class="header__nav-link">サービスの特徴</a>
+          <a href="#pricing" class="header__nav-link">料金プラン</a>
+          <a href="#faq" class="header__nav-link">よくあるご質問</a>
+        </nav>
+        <button class="header__menu-toggle" aria-label="メニュー">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="header__overlay"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================
+         1. Hero Section
+         ======================================== -->
+    <section class="hero section" id="hero">
+      <div class="hero__bg">
+        <div class="hero__bg-image placeholder-image" data-size="Background Image">
+                  </div>
+        <div class="hero__bg-overlay"></div>
+      </div>
+      <div class="container">
+        <div class="hero__inner">
+          <div class="hero__content">
+            <h1 class="hero__title fade-in">
+              ここにキャッチコピーが入ります
+            </h1>
+            <p class="hero__subtitle fade-in">
+              ここに説明文が入ります。サービスの特徴や魅力を伝える文章を記載してください。ユーザーの心に響くメッセージをここに。
+            </p>
+            <div class="hero__buttons fade-in stagger-1">
+              <a href="#" class="btn btn--primary">今すぐ始める</a>
+              <a href="#" class="btn btn--secondary">詳しく見る</a>
+            </div>
+          </div>
+          <div class="hero__image placeholder-image simple-fade stagger-1" data-size="600 × 450">
+                      </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         2. Features Section
+         ======================================== -->
+    <section class="features section section--alt" id="features">
+      <div class="container">
+        <header class="features__header">
+          <h2 class="heading-mask">
+            <span class="heading-mask__text">サービスの特徴</span>
+          </h2>
+        </header>
+        <div class="features__grid">
+          <article class="feature-card fade-in">
+                        <div class="feature-card__icon">
+              <span class="feature-card__icon-shape feature-card__icon-shape--circle"></span>
+            </div>
+            <h3 class="feature-card__title">特徴タイトル 1</h3>
+            <p class="feature-card__text">ここに説明文が入ります。サービスの特徴や魅力を伝える文章を記載してください。ユーザーにとってのメリットを具体的に伝えましょう。</p>
+          </article>
+          <article class="feature-card fade-in stagger-1">
+                        <div class="feature-card__icon">
+              <span class="feature-card__icon-shape feature-card__icon-shape--square"></span>
+            </div>
+            <h3 class="feature-card__title">特徴タイトル 2</h3>
+            <p class="feature-card__text">ここに説明文が入ります。サービスの特徴や魅力を伝える文章を記載してください。ユーザーにとってのメリットを具体的に伝えましょう。</p>
+          </article>
+          <article class="feature-card fade-in stagger-2">
+                        <div class="feature-card__icon">
+              <span class="feature-card__icon-shape feature-card__icon-shape--triangle"></span>
+            </div>
+            <h3 class="feature-card__title">特徴タイトル 3</h3>
+            <p class="feature-card__text">ここに説明文が入ります。サービスの特徴や魅力を伝える文章を記載してください。ユーザーにとってのメリットを具体的に伝えましょう。</p>
+          </article>
+          <article class="feature-card fade-in stagger-3">
+                        <div class="feature-card__icon">
+              <span class="feature-card__icon-shape feature-card__icon-shape--diamond"></span>
+            </div>
+            <h3 class="feature-card__title">特徴タイトル 4</h3>
+            <p class="feature-card__text">ここに説明文が入ります。サービスの特徴や魅力を伝える文章を記載してください。ユーザーにとってのメリットを具体的に伝えましょう。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         3. Showcase Section (Left Text / Right Slider)
+         ======================================== -->
+    <section class="showcase section" id="showcase">
+      <div class="container">
+        <div class="showcase__inner">
+          <div class="showcase__content fade-in">
+            <h2 class="showcase__title">ここに製品・サービスの<br>魅力を伝える見出し</h2>
+            <p class="showcase__text">
+              ここに説明文が入ります。製品やサービスの特徴、ユーザーにとってのメリットを具体的に記載してください。ビジュアルと合わせて訴求力を高めましょう。
+            </p>
+            <div class="showcase__features">
+              <div class="showcase__feature">
+                <span class="showcase__feature-icon">✓</span>
+                <span>ここに特徴ポイント 1</span>
+              </div>
+              <div class="showcase__feature">
+                <span class="showcase__feature-icon">✓</span>
+                <span>ここに特徴ポイント 2</span>
+              </div>
+              <div class="showcase__feature">
+                <span class="showcase__feature-icon">✓</span>
+                <span>ここに特徴ポイント 3</span>
+              </div>
+            </div>
+          </div>
+          <div class="showcase__slider-wrapper simple-fade stagger-1">
+            <div class="showcase__slider" id="showcaseSlider">
+              <div class="showcase__slide placeholder-image" data-size="600 × 450">
+                              </div>
+              <div class="showcase__slide placeholder-image" data-size="600 × 450">
+                              </div>
+              <div class="showcase__slide placeholder-image" data-size="600 × 450">
+                              </div>
+            </div>
+            <div class="showcase__slider-nav">
+              <button class="showcase__slider-btn" id="showcasePrev" aria-label="前へ">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 18l-6-6 6-6"/>
+                </svg>
+              </button>
+              <button class="showcase__slider-btn" id="showcaseNext" aria-label="次へ">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 18l6-6-6-6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         4. Full Width 3-Column Section
+         ======================================== -->
+    <section class="fullwidth-trio" id="fullwidth-trio">
+      <article class="fullwidth-trio__item">
+        <div class="fullwidth-trio__image">
+          <div class="placeholder-image" data-size="Full">
+                      </div>
+        </div>
+        <div class="fullwidth-trio__overlay"></div>
+        <div class="fullwidth-trio__content fade-in">
+          <p class="fullwidth-trio__number">01</p>
+          <h3 class="fullwidth-trio__title">サービス A</h3>
+          <p class="fullwidth-trio__text">ここに説明文が入ります。サービスの特徴を簡潔に伝えましょう。</p>
+        </div>
+      </article>
+      <article class="fullwidth-trio__item">
+        <div class="fullwidth-trio__image">
+          <div class="placeholder-image" data-size="Full">
+                      </div>
+        </div>
+        <div class="fullwidth-trio__overlay"></div>
+        <div class="fullwidth-trio__content fade-in stagger-1">
+          <p class="fullwidth-trio__number">02</p>
+          <h3 class="fullwidth-trio__title">サービス B</h3>
+          <p class="fullwidth-trio__text">ここに説明文が入ります。サービスの特徴を簡潔に伝えましょう。</p>
+        </div>
+      </article>
+      <article class="fullwidth-trio__item">
+        <div class="fullwidth-trio__image">
+          <div class="placeholder-image" data-size="Full">
+                      </div>
+        </div>
+        <div class="fullwidth-trio__overlay"></div>
+        <div class="fullwidth-trio__content fade-in stagger-2">
+          <p class="fullwidth-trio__number">03</p>
+          <h3 class="fullwidth-trio__title">サービス C</h3>
+          <p class="fullwidth-trio__text">ここに説明文が入ります。サービスの特徴を簡潔に伝えましょう。</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========================================
+         5. Steps Section (Left Image / Right Text)
+         ======================================== -->
+    <section class="steps section section--alt" id="steps">
+      <div class="container">
+        <div class="steps__inner">
+          <div class="steps__image-wrapper">
+            <div class="steps__image placeholder-image simple-fade" data-size="540 × 405">
+                          </div>
+            <div class="steps__image-accent"></div>
+          </div>
+          <div class="steps__content">
+            <header class="steps__header fade-in">
+              <h2 class="steps__title">かんたん3ステップで<br>すぐに始められます</h2>
+            </header>
+            <div class="steps__list">
+              <div class="step-item fade-in">
+                <span class="step-item__number">01</span>
+                <div class="step-item__content">
+                  <h3 class="step-item__title">ステップ 1 のタイトル</h3>
+                  <p class="step-item__text">ここに説明文が入ります。このステップで何をするのか、具体的に記載してください。</p>
+                </div>
+              </div>
+              <div class="step-item fade-in stagger-1">
+                <span class="step-item__number">02</span>
+                <div class="step-item__content">
+                  <h3 class="step-item__title">ステップ 2 のタイトル</h3>
+                  <p class="step-item__text">ここに説明文が入ります。このステップで何をするのか、具体的に記載してください。</p>
+                </div>
+              </div>
+              <div class="step-item fade-in stagger-2">
+                <span class="step-item__number">03</span>
+                <div class="step-item__content">
+                  <h3 class="step-item__title">ステップ 3 のタイトル</h3>
+                  <p class="step-item__text">ここに説明文が入ります。このステップで何をするのか、具体的に記載してください。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         6. Pricing Section
+         ======================================== -->
+    <section class="pricing section" id="pricing">
+      <div class="container">
+        <header class="pricing__header">
+          <h2 class="heading-mask">
+            <span class="heading-mask__text">料金プラン</span>
+          </h2>
+        </header>
+        <div class="pricing__grid">
+          <article class="pricing-card fade-in">
+                        <h3 class="pricing-card__name">ベーシック</h3>
+            <p class="pricing-card__price">¥9,800</p>
+            <p class="pricing-card__period">/ 月額</p>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">基本機能がすべて利用可能</li>
+              <li class="pricing-card__feature">メールサポート</li>
+              <li class="pricing-card__feature">月間レポート</li>
+            </ul>
+            <a href="#" class="btn btn--secondary">プランを選択</a>
+          </article>
+          <article class="pricing-card pricing-card--featured fade-in stagger-1">
+            <span class="pricing-card__badge">人気</span>
+                        <h3 class="pricing-card__name">スタンダード</h3>
+            <p class="pricing-card__price">¥19,800</p>
+            <p class="pricing-card__period">/ 月額</p>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">すべての基本機能</li>
+              <li class="pricing-card__feature">優先サポート</li>
+              <li class="pricing-card__feature">週間レポート</li>
+              <li class="pricing-card__feature">API アクセス</li>
+            </ul>
+            <a href="#" class="btn btn--primary">プランを選択</a>
+          </article>
+          <article class="pricing-card fade-in stagger-2">
+                        <h3 class="pricing-card__name">プレミアム</h3>
+            <p class="pricing-card__price">¥39,800</p>
+            <p class="pricing-card__period">/ 月額</p>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">すべての機能を無制限で</li>
+              <li class="pricing-card__feature">専任サポート</li>
+              <li class="pricing-card__feature">リアルタイムレポート</li>
+              <li class="pricing-card__feature">カスタム連携</li>
+            </ul>
+            <a href="#" class="btn btn--secondary">プランを選択</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         7. Compare Section (Full Width 2-Column)
+         ======================================== -->
+    <section class="compare section" id="compare">
+      <div class="container">
+        <header class="compare__header">
+          <h2 class="heading-mask">
+            <span class="heading-mask__text">導入効果</span>
+          </h2>
+        </header>
+        <div class="compare__grid">
+          <div class="compare-panel compare-panel--before fade-in">
+                        <span class="compare-panel__label">Before</span>
+            <h3 class="compare-panel__title">導入前の課題</h3>
+            <p class="compare-panel__text">
+              ここに導入前の課題や問題点を記載してください。ユーザーが共感できる具体的な内容を。
+            </p>
+            <div class="compare-panel__image placeholder-image simple-fade" data-size="480 × 300">
+                          </div>
+            <ul class="compare-panel__list">
+              <li class="compare-panel__list-item">課題ポイント 1</li>
+              <li class="compare-panel__list-item">課題ポイント 2</li>
+              <li class="compare-panel__list-item">課題ポイント 3</li>
+            </ul>
+          </div>
+          <div class="compare-panel compare-panel--after fade-in stagger-1">
+                        <span class="compare-panel__label">After</span>
+            <h3 class="compare-panel__title">導入後の改善</h3>
+            <p class="compare-panel__text">
+              ここに導入後の改善点や効果を記載してください。具体的な変化を示しましょう。
+            </p>
+            <div class="compare-panel__image placeholder-image simple-fade stagger-1" data-size="480 × 300">
+                          </div>
+            <ul class="compare-panel__list">
+              <li class="compare-panel__list-item">改善ポイント 1</li>
+              <li class="compare-panel__list-item">改善ポイント 2</li>
+              <li class="compare-panel__list-item">改善ポイント 3</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         8. Full Width 2-Split Section
+         ======================================== -->
+    <section class="fullwidth-split" id="fullwidth-split">
+      <div class="fullwidth-split__image">
+        <div class="fullwidth-split__image-inner">
+          <div class="placeholder-image" data-size="Full Width">
+                      </div>
+        </div>
+      </div>
+      <div class="fullwidth-split__content">
+        <div class="fade-in">
+          <h2 class="fullwidth-split__title">画面いっぱいに広がる<br>インパクトのあるレイアウト</h2>
+          <p class="fullwidth-split__text">
+            ここに説明文が入ります。全幅を使った大胆なレイアウトで、製品やサービスの世界観を強く印象づけることができます。
+          </p>
+          <a href="#" class="btn btn--primary">詳しく見る</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         9. Full Width 2-Split Section (Reverse + Dark)
+         ======================================== -->
+    <section class="fullwidth-split fullwidth-split--reverse fullwidth-split--dark" id="fullwidth-split-2">
+      <div class="fullwidth-split__image">
+        <div class="fullwidth-split__image-inner">
+          <div class="placeholder-image" data-size="Full Width">
+                      </div>
+        </div>
+      </div>
+      <div class="fullwidth-split__content">
+        <div class="fade-in">
+          <h2 class="fullwidth-split__title">左右反転で<br>リズムを生み出す</h2>
+          <p class="fullwidth-split__text">
+            ここに説明文が入ります。反転レイアウトとダークテーマを組み合わせることで、視覚的な変化とコントラストを演出します。
+          </p>
+          <a href="#" class="btn btn--primary">詳しく見る</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         10. Gallery Section
+         ======================================== -->
+    <section class="gallery section" id="gallery">
+      <header class="gallery__header">
+        <h2 class="heading-mask">
+          <span class="heading-mask__text">ギャラリー</span>
+        </h2>
+      </header>
+      <div class="gallery__slider-wrapper">
+        <div class="gallery__slider">
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+          <!-- Duplicate for infinite loop -->
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+          <div class="gallery__slide placeholder-image" data-size="400 × 250"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         11. Overlap Full Width Section
+         ======================================== -->
+    <section class="overlap-fullwidth" id="overlap-fullwidth">
+      <div class="overlap-fullwidth__bg">
+        <div class="placeholder-image simple-fade" data-size="Full Screen">
+                  </div>
+      </div>
+      <div class="overlap-fullwidth__overlay"></div>
+      <div class="overlap-fullwidth__content fade-in">
+        <h2 class="overlap-fullwidth__title">ビジュアル重視の<br>インパクト訴求</h2>
+        <p class="overlap-fullwidth__text">
+          ここに説明文が入ります。全画面背景画像にオーバーレイを重ね、中央にメッセージを配置するレイアウトです。
+        </p>
+        <div class="overlap-fullwidth__buttons">
+          <a href="#" class="btn btn--primary">今すぐ始める</a>
+          <a href="#" class="btn btn--secondary">詳しく見る</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         13. FAQ Section
+         ======================================== -->
+    <section class="faq section" id="faq">
+      <div class="container">
+        <header class="faq__header">
+          <h2 class="heading-mask">
+            <span class="heading-mask__text">よくあるご質問</span>
+          </h2>
+        </header>
+        <div class="faq__list">
+          <div class="faq-item">
+            <button class="faq-item__question">
+              <span>ここに質問が入ります。サービスに関するよくある疑問を記載してください。</span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__answer">
+              <p class="faq-item__answer-inner">ここに回答が入ります。質問に対する詳細な説明を記載してください。ユーザーの疑問を解消する具体的な情報を提供しましょう。</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question">
+              <span>料金プランの変更はできますか？</span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__answer">
+              <p class="faq-item__answer-inner">はい、いつでも変更可能です。アップグレードは即時反映され、ダウングレードは次回請求日から適用されます。</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question">
+              <span>無料トライアルはありますか？</span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__answer">
+              <p class="faq-item__answer-inner">はい、14日間の無料トライアルをご用意しています。クレジットカードの登録なしでお試しいただけます。</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question">
+              <span>サポート対応時間を教えてください。</span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__answer">
+              <p class="faq-item__answer-inner">メールサポートは24時間受付、チャットサポートは平日9:00〜18:00で対応しています。プレミアムプランでは24時間対応も可能です。</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-item__question">
+              <span>解約方法を教えてください。</span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__answer">
+              <p class="faq-item__answer-inner">管理画面からいつでも解約可能です。解約後も契約期間終了まではサービスをご利用いただけます。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+       Footer
+       ======================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <p class="footer__logo">DEMO SITE</p>
+          <p class="footer__description">
+            ここに会社やサービスの簡単な説明が入ります。ブランドの価値観やミッションを伝えましょう。
+          </p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__column-title">製品</h4>
+          <a href="#" class="footer__link">機能一覧</a>
+          <a href="#" class="footer__link">料金プラン</a>
+          <a href="#" class="footer__link">導入事例</a>
+          <a href="#" class="footer__link">アップデート</a>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__column-title">サポート</h4>
+          <a href="#" class="footer__link">ヘルプセンター</a>
+          <a href="#" class="footer__link">お問い合わせ</a>
+          <a href="#" class="footer__link">ステータス</a>
+          <a href="#" class="footer__link">API ドキュメント</a>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__column-title">会社情報</h4>
+          <a href="#" class="footer__link">会社概要</a>
+          <a href="#" class="footer__link">採用情報</a>
+          <a href="#" class="footer__link">ブログ</a>
+          <a href="#" class="footer__link">プレスキット</a>
+        </div>
+        <div class="footer__column">
+          <h4 class="footer__column-title">法的情報</h4>
+          <a href="#" class="footer__link">利用規約</a>
+          <a href="#" class="footer__link">プライバシーポリシー</a>
+          <a href="#" class="footer__link">特定商取引法</a>
+          <a href="#" class="footer__link">Cookie ポリシー</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 DEMO SITE. All rights reserved.</p>
+        <p>このサイトはデモテンプレートです</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
